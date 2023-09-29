@@ -1,5 +1,6 @@
 # Tony-Z-Otto Main Wiki Home
-&#2196; *Home* &dot _&#2190; Back_ &dot _&up; Up_ &dot _&right; Next_ &dot _&down; First;_ 
-Welcome to the wiki for the main projects in Tony Otto's GitHub repository.
+&#x2B09;*Home* &#x2B25; &#x2B60;_Back_ &#x2B25; &#x2B61;_Up_ &#x2B25; &#x2B60;_Next_ &#x2B25; &#x2B69;_First;_ 
+
+Welcome to the Wiki Home page for the main projects in Tony Otto's GitHub repository.
 
 
