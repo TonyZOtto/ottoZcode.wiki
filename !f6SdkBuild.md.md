@@ -38,7 +38,7 @@
 
 * Sat Sep 30
  * Setup GitHub Development Code Repository
-   * Free for limited number of users
+   * Free _Commercal (i.e. Private)_ for limited number of users
    * Obtain INDIface2 source code snapshot from Steve
 
 ## October 2023
