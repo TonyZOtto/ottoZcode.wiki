@@ -5,4 +5,4 @@ Welcome to the Wiki Home page for the main projects in Tony Otto's GitHub reposi
 
 ## Topics
 
-* [INDIface6 SCK Build](!f6SdkBuild.md)
+* [INDIface6 SDK Build Plan](!f6SdkBuild.md)
