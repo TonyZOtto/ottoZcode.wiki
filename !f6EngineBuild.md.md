@@ -1,5 +1,5 @@
-# INDIface6 SDK Build Calendar
-&#x2B09;*Home* &#x2B25; &#x2B60;_Back_ &#x2B25; &#x2B61;_Up_ &#x2B25; &#x2B60;_Next_ &#x2B25; &#x2B69;_First;_ 
+# INDIface6 Engine Build Plan
+&#x2B09;*[Home](Home.md)* &#x2B25; &#x2B60;_Back_ &#x2B25; &#x2B61;_Up_ &#x2B25; &#x2B62;_Next_ &#x2B25; &#x2B69;_First;_ 
 
 
 ## Current Status
@@ -29,7 +29,7 @@
 * Thu Sep 28
   * Latitude downloading Windows 10 installation in progress (40% to date)
 
-* Fri Sep 29
+* ~Fri Sep 29~ _Still Downloading: Move to Sun Oct 1_
   * Latitude setup
     * Win10 cross development partition
     * Win10 testing partition
@@ -53,9 +53,9 @@
   * Initialize repository with code from Steve
 
 * Mon Oct 2
+  * Start Linux development tool downloads at Library
 
 * Tue Oct 3
-  * Start Linux development tool downloads at Library
 
 * Wed Oct 4
   * Power cord for Micro Tower expected 
