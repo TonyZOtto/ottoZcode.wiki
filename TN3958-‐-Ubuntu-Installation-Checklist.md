@@ -11,3 +11,18 @@
 * [ ] Burn ISO to bootable USB thumb drive
 * [ ] Insure unused partition is available on the host hard disk
 
+## Installation
+
+* Boot from ISO thumb drive
+  * [ ] Select keyboard, timezone, etc.
+  * [ ] Install to desired partitions
+    * `/boot/efi` fat32 100MB
+    * `/` ext4 root {desired size}
+  * [ ] Add primary administrator account `toor:toor`
+
+## Initial Setup
+
+* Boot from primary disk, select desired Ubuntu system
+  * [ ] Update to current
+  * [ ] Create User Accounts [wiki](User-Accounts)
+  * [ ] ...TBD
