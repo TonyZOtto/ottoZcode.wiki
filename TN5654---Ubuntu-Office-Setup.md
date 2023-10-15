@@ -13,5 +13,4 @@
 
 * [ ] Apache OpenOffice
  * Reference: [Apache](https://www.openoffice.org/product/linux.html) & [Liberian Geek](https://www.liberiangeek.net/2013/08/apache-openoffice-4-0-releasedheres-how-to-install-it-in-ubuntu/)
- * Download
-    * http://www.openoffice.org/download/
+ * [Download](http://www.openoffice.org/download/)
