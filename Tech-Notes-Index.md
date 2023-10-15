@@ -1,4 +1,4 @@
-# Tech Notes Main
+# Tech Notes Index
 
 ## Topical
 
