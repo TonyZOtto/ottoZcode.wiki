@@ -4,23 +4,23 @@
 
 ### Infrastructure
 
-* [TN1357 - Infrastructure](./TechNotes/1357-Infrastructure.md)
-  * [TN4663 - Host Machines](./TechNotes/4663-Hosts.md)
+* [TN1357 - Infrastructure](TN1357---Infrastructure)
+  * [TN4663 - Host Machines](TN4663---Host-Machines)
 
 ### Installation
 
-* [TN3958 - Ubuntu Installation](./TechNotes/TN3958-UbuntuInstall)
-* [TN1324 - Ubuntu Baseline Setup](./TechNotes/TN1324-UbuntuBaseline)
+* [TN3958 - Ubuntu Installation](TN3958---Ubuntu-Installation)
+* [TN1324 - Ubuntu Baseline Setup](TN1324---Ubuntu-Baseline-Setup)
 
 ### Ubuntu
 
-* [TN3958 - Ubuntu Installation](./TechNotes/TN3958-UbuntuInstall)
-* [TN1324 - Ubuntu Baseline Setup](./TechNotes/TN1324-UbuntuBaseline)
+* [TN3958 - Ubuntu Installation](TN3958---Ubuntu-Installation)
+* [TN1324 - Ubuntu Baseline Setup](TN1324---Ubuntu-Baseline-Setup)
 
 ## Numerical
 
-* [TN1324 - Ubuntu Baseline Setup](./TechNotes/TN1324-UbuntuBaseline)
-* [TN1357 - Infrastructure](./TechNotes/1357-Infrastructure.md)
-* [TN3958 - Ubuntu Installation](./TechNotes/TN3958-UbuntuInstall)
-* [TN4663 - Host Machines](./TechNotes/4663-Hosts.md)
+* [TN1324 - Ubuntu Baseline Setup](TN1324---Ubuntu-Baseline-Setup)
+* [TN1357 - Infrastructure](TN1357---Infrastructure)
+* [TN3958 - Ubuntu Installation](TN3958---Ubuntu-Installation)
+* [TN4663 - Host Machines](TN4663---Host-Machines)
 
