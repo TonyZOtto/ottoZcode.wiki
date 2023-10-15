@@ -7,7 +7,7 @@
 
 * [ ] Download Installation ISO disk image for the Unix to be installed. Currently Lubuntu 22.04.3 LTS and Ubuntu Studio 23.10 are installed or planned.
   * [Lubuntu ISO Download](https://cdimage.ubuntu.com/lubuntu/releases/22.04.3/release/lubuntu-22.04.3-desktop-amd64.iso)
-  * [Ubuntu Studio ISO Download (torrent)](https://cdimage.ubuntu.com/ubuntustudio/releases/23.10/release/ubuntustudio-23.10-dvd-amd64.iso.torrent)
+  * [Ubuntu Studio ISO Download](https://cdimage.ubuntu.com/ubuntustudio/releases/23.10/release/ubuntustudio-23.10-dvd-amd64.iso)
 * [ ] Burn ISO to bootable USB thumb drive
 * [ ] Insure unused partition is available on the host hard disk
 
