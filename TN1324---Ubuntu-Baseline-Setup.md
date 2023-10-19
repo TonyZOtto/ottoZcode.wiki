@@ -19,6 +19,14 @@ This will guide setup of base line Linux software for a new installation.
   * Reference: [Linuxize](https://linuxize.com/post/how-to-install-gcc-compiler-on-ubuntu-18-04/)
   * $ `sudo apt install build-essential`
 
+* [ ] git & Glint
+  * Reference: [G4G](https://www.geeksforgeeks.org/how-to-install-configure-and-use-git-on-ubuntu/)
+  * $ `sudo apt-get install git'
+  * Reference: [git-scm](https://glint.info/en/)
+  * Reference: [SnapCr](https://snapcraft.io/glint)
+  * `` click [Install]
+  * $ `sudo snap install glint`
+
 * [ ] Qt
   * For Qt Creator and Libraries
   * Download `qt-unified-linux-x64-4.?.?-online.run` from qt.io/download open source
@@ -31,3 +39,6 @@ This will guide setup of base line Linux software for a new installation.
     * _Installation_
       * to `opt\Qt` or alternative
       * First pass check Q6 6.? Development Environment
+      * Agree, Next>
+      * [Install]
+
