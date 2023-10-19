@@ -12,7 +12,7 @@ This will guide setup of base line Linux software for a new installation.
 
 * [ ] WhatsApp
   * Reference: [Snap Craft](https://snapcraft.io/install/whatsapp-for-linux/ubuntu)
-  * $ `sudo snap install whatsapp-for-linux`sudo apt install build-essential] 
+  * $ `sudo snap install whatsapp-for-linux`
 
 * [ ] gcc & friends
   * If planning for any development
