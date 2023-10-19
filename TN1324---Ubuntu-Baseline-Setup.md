@@ -18,3 +18,16 @@ This will guide setup of base line Linux software for a new installation.
   * If planning for any development
   * Reference: [Linuxize](https://linuxize.com/post/how-to-install-gcc-compiler-on-ubuntu-18-04/)
   * $ `sudo apt install build-essential`
+
+* [ ] Qt
+  * For Qt Creator and Libraries
+  * Download `qt-unified-linux-x64-4.?.?-online.run` from qt.io/download open source
+  * $ `cd ~/Downloads`
+  * $ `chmod 500 qt-`<tab>
+  * $ `sudo ./qt-`<tab>
+    * Enter email address and Lakewood password, Next>
+    * Agree, enter company name or check no-company, Next>, Next>
+    * Help or disable, Next>
+    * _Installation_
+      * to `opt\Qt` or alternative
+      * First pass check Q6 6.? Development Environment
