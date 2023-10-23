@@ -2,6 +2,26 @@
 
 ## Utilities
 
+* [ ] Paragon Partition Manager
+* [ ] qBittorrent
+* [ ] LibreOffice
+* [ ] yEd Diagram Editor
+* [ ] InkScape
+* [ ] IrFan Image Viewer
+* [ ] Vlan Video Player
+* [ ] git & Glint
+* [ ] gcc & friends
+* [ ] cmake
+* [ ] Visual Studio
+* [ ] Qt6
+* [ ] Chrome
+* [ ] WhatsApp
+* [ ] Notepad++
+* [ ] VNC
+* [ ] Google Keep?
+* [ ] Google Drive
+* [ ] 
+
 * [ ] Gadwin PrintScreen
   * _Preferences_ as desired
   * Note _HotKeys_
