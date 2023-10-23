@@ -14,7 +14,7 @@
 
 * [TN3958 - Ubuntu Installation](TN3958---Ubuntu-Installation)
 * [TN1324 - Ubuntu Baseline Setup](TN1324---Ubuntu-Baseline-Setup)
-* [TN1324 - Windows Baseline Setup](TN1324---Windows-Baseline-Setup)
+* [TN4121 - Windows Baseline Setup](TN1324---Windows-Baseline-Setup)
 * [TN5654 - Ubuntu Office Setup](TN5654---Ubuntu-Office-Setup)
 
 ### Ubuntu
@@ -22,10 +22,15 @@
 * [TN3958 - Ubuntu Installation](TN3958---Ubuntu-Installation)
 * [TN1324 - Ubuntu Baseline Setup](TN1324---Ubuntu-Baseline-Setup)
 
+### Windows
+
+* [TN4121 - Windows Baseline Setup](TN1324---Windows-Baseline-Setup)
+
 ## Numerical
 
 * [TN1324 - Ubuntu Baseline Setup](TN1324---Ubuntu-Baseline-Setup)
 * [TN1357 - Infrastructure](TN1357---Infrastructure)
 * [TN3958 - Ubuntu Installation](TN3958---Ubuntu-Installation)
+* [TN4121 - Windows Baseline Setup](TN1324---Windows-Baseline-Setup)
 * [TN4663 - Host Machines](TN4663---Host-Machines)
 
