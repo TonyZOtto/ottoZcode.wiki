@@ -11,7 +11,15 @@
 * [x] Paragon Partition Manager
 * [x] qBittorrent
 * [ ] Google Keep?
-* [ ] Google Drive
+* [ ] Google Drive for Desktop
+  * `https://www.google.com/drive/download/`, press [Download for Desktop]
+  * When downloaded, run, press [Install]
+  * When installed, press [Launch]
+    * Press [Get Started], [Sign In]
+    * Press [Add Folder], add `E:\GDrive`
+    * Press [Next], [Got It]
+    * Check `Pictures` and `Videos`, Press [Next]
+    * Press [Next], [Open Drive]
 
 * [x] Gadwin PrintScreen
   * _Preferences_ as desired
