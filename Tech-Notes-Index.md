@@ -14,6 +14,7 @@
 
 * [TN3958 - Ubuntu Installation](TN3958---Ubuntu-Installation)
 * [TN1324 - Ubuntu Baseline Setup](TN1324---Ubuntu-Baseline-Setup)
+* [TN1324 - Windows Baseline Setup](TN1324---Windows-Baseline-Setup)
 * [TN5654 - Ubuntu Office Setup](TN5654---Ubuntu-Office-Setup)
 
 ### Ubuntu
