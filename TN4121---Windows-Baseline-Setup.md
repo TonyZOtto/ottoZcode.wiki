@@ -77,7 +77,34 @@
 ## Software Development
 
 * [ ] Notepad++
+  * From: `https://notepad-plus-plus.org/downloads/v8.5.8/`
+  * `https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.5.8/npp.8.5.8.Installer.x64.exe`
+  * When downloaded (fast), Run
+    * Press [Next], Accept, [Next]
+    * Install to `E:\Lang\Notepad++`, [Next]
+    * Defaults, [Next], [Install]
+    * [Finish]
 * [ ] git & Glint
+  * Reference: [Git-SCM](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+  * Reference: [Git For Windows](https://gitforwindows.org/)
+  * At [Git-SCM Windows Download](https://git-scm.com/download/win), Select 64-bit Setup
+  * When downloaded, Run
+    * Press [Next], Install to `E:\Lang\Git`
+    * Check Desktop Icons, Bash Profile in Shell, Press [Next]*2
+    * Select Use Notepad++, Press [Next]
+    * Select Override, `main`, Press [Next]
+    * Select Git from Command Line, Press [Next]
+    * Select Bundled SSH, Press [Next]
+    * Select OpenSSL, Press [Next]
+    * Select Windows/Unix, Press [Next]
+    * Select Windows Console, Press [Next]
+    * Default to Default, Press [Next]
+    * Select Credential Manager, Press [Next]
+    * Default Enables twice, Press [Next], Press **[Install]**
+    * Press [Finish] and view Release Notes
+
+
+
 * [ ] gcc & friends
 * [ ] cmake
 * [ ] Visual Studio
