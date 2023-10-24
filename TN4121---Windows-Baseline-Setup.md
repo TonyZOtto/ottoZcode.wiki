@@ -4,16 +4,10 @@
 ## Baseline
 
 * [x] Chrome
-* [ ] VNC
-  * Viewer
-    * `https://www.realvnc.com/en/connect/download/viewer/`, Select [Windows], [x64], Press [Download]
-  * Server
-    * `https://www.realvnc.com/en/connect/download/vnc/`, Select [Windows], [x64], Press [Download]
-  * Setup account: ottoztony@gmail.com:LakeLanc3r79
-    * Activate in GMail
-  * Run Server, accept defaults, Press [Finish]
-    * 
-  * Run Viewer, 
+* [ ] ~~VNC~~ _Hold for now_
+  * ~~Viewer `https://www.realvnc.com/en/connect/download/viewer/`, Select [Windows], [x64], Press [Download]~~
+  * ~~Server `https://www.realvnc.com/en/connect/download/vnc/`, Select [Windows], [x64], Press [Download]~~
+  * ~~Setup account: ottoztony@gmail.com:LakeLanc3r79~~
   
 
 ## Utilities
@@ -70,10 +64,13 @@
   * `https://www.irfanview.com/64bit.htm`, Select 64-bit Download link
   * `https://www.fosshub.com/IrfanView.html?dwl=iview462_x64_setup.exe`
     * Click `IRFANVIEW Download`
-    * When downloaded, run iview-...exe
-    * Install for all to `E:\Lang\IrfanView\`
-    * Press [Next]*4, [Done]
-    * **TODO:** Associate JPG, PNG, etc in Windows Settings
+      * When downloaded, run iview-...exe
+      * Install for all to `E:\Lang\IrfanView\`
+      * Press [Next]*4, [Done]
+      * **TODO:** Associate JPG, PNG, etc in Windows Settings
+    * Click `Plugins Win64`
+      * When downloaded, Run
+      * Confirm `E:\Lang\IrfanView\` folder, Press [Next]
 * [ ] Vlan Video Player
 * [ ] gimp
 
