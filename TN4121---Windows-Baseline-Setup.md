@@ -126,6 +126,16 @@
     * Default Tasks, Press [Next], Press [Install], ..., Press [Finish]
     * 
 * [ ] g++ & friends
+  * Reference: https://www.freecodecamp.org/news/how-to-install-c-and-cpp-compiler-on-windows/
+  * [ ] From `https://www.msys2.org/`, Download `msys2-x86_64-20230718.exe`
+  * [ ] When downloaded, Run, Press [Next], 
+    * Install to `E:\Lang\MSYS2`, Press [Next]
+    * Default shortcut, Press [Next], ...
+    * Press [Next], Check Run, [Finish]
+    * **Warning:** This run didn't work; From Start Menu Search, Type MSYS, Select `MSYS2 MSYS` and Run as Administrator
+  * From MSYS2 Terminal
+    * $ `pacman -Syu`, ..., Enter `Y` twice
+    * $
 * [ ] CMake
 * [ ] Qt6
 
