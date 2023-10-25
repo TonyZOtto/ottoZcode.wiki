@@ -43,7 +43,8 @@
 
 ## Social
 
-* [-] WhatsApp
+* _Hold for now_
+* [ ] WhatsApp
 * [ ] Skype
 * [ ] Zoom
 
@@ -72,7 +73,11 @@
       * When downloaded, Run
       * Confirm `E:\Lang\IrfanView\` folder, Press [Next]
 * [ ] Vlan Video Player
-* [ ] gimp
+  * `https://www.videolan.org/vlc/download-windows.html`, Press [Download VLC]
+* [ ] Gimp
+  * `https://www.gimp.org/downloads/`, Click [Windows], Press [Download via Torrent]
+  * When torrent finished, Run, Press [Install], ..., ..., Press [Finish]
+  * It is installed to `C:\Program Files\GIMP 2`
 
 ## Software Development
 
@@ -102,12 +107,26 @@
     * Select Credential Manager, Press [Next]
     * Default Enables twice, Press [Next], Press **[Install]**
     * Press [Finish] and view Release Notes
+  * Reference: 
+  * From `https://glint.info/en/download`, Select [Windows x64]
+  * When downloaded, Run
+    * Select Anyone, Press [Next]
+    * Install to `E:\Lang\Glint`, Press [Install], ..., Press [Finish]
+  * **ToDo:** Setup 2 part authentication
 
+## Build Environment
 
-
-* [ ] gcc & friends
-* [ ] cmake
-* [ ] Visual Studio
+* [ ] Visual Studio Code
+  * Reference: [Visual StudioCode](https://code.visualstudio.com/docs/setup/windows)
+  * `https://go.microsoft.com/fwlink/?LinkID=534107`, Automatic Download
+  * Run `VSCodeUserSetup`... .exe
+    * Accept, Press [Next]
+    * Install to `E:\Lang\Microsoft VS Code`, Press [Next]
+    * Default Start Menu, Press [Next]
+    * Default Tasks, Press [Next], Press [Install], ..., Press [Finish]
+    * 
+* [ ] g++ & friends
+* [ ] CMake
 * [ ] Qt6
 
  
