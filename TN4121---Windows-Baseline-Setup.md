@@ -8,7 +8,6 @@
   * ~~Viewer `https://www.realvnc.com/en/connect/download/viewer/`, Select [Windows], [x64], Press [Download]~~
   * ~~Server `https://www.realvnc.com/en/connect/download/vnc/`, Select [Windows], [x64], Press [Download]~~
   * ~~Setup account: ottoztony@gmail.com:LakeLanc3r79~~
-  
 
 ## Utilities
 
@@ -113,6 +112,15 @@
     * Select Anyone, Press [Next]
     * Install to `E:\Lang\Glint`, Press [Install], ..., Press [Finish]
   * **ToDo:** Setup 2 part authentication
+* Github Desktop
+  * Reference: [Github Docs](https://docs.github.com/en/enterprise-cloud@latest/desktop/installing-and-authenticating-to-github-desktop/installing-github-desktop)
+  * From: [Github Desktop](https://desktop.github.com/)
+  * Press [[Download 64-bit Windows](https://central.github.com/deployments/desktop/desktop/latest/win32)] _Even though the link says 32 bit_
+  * When downloaded, Run:
+    * Press [Signin to Github]
+    * Press [Open Github Desktop]
+
+
 
 ## Build Environment
 
