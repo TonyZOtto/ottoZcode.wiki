@@ -42,9 +42,13 @@
 
 * Repeat for opencv_contrib
 
+## Initial Configuration
 
-
-
+* [ ] Open CMD Console
+* [ ] > `cmake-gui`
+  * [ ] Set source code to: `E:/Code/opencv`
+  * [ ] Set binary directory to: `E:\Temp\OpenCV4\Build`
+  * [ ] Press [Configure]
 
 
 
