@@ -36,6 +36,11 @@
     * ...
     * Uncheck `Save v4.x only`
     * Press [Create Fork]
-  
+  * Open CMD Console
+    * > `E:`, > `cd \Code\GitHub`
+    * > `gh repo clone TonyZOtto/opencv`
+
+
+
 
 
