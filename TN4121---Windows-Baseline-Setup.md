@@ -119,6 +119,18 @@
   * When downloaded, Run:
     * Press [Signin to Github]
     * Press [Open Github Desktop]
+* GitHub CLI
+  * Reference: `https://cli.github.com/`
+  * From: `https://github.com/cli/cli/releases/tag/v2.37.0` or later
+  * Download: `https://github.com/cli/cli/releases/download/v2.37.0/gh_2.37.0_windows_amd64.msi` or later
+  * When downloaded, Run, Press [Next]
+    * Install to: `E:\Lang\GitHubCLI`, Press [Next], [Install], ..., [Finish]
+    * > `E:`, > `cd \Lang\GitHubCLI`, > `gh --version`, Expect v2.37.0 (2023-10-17) 
+  * Add `E:\Lang\GitHubCLI` to `PATH`
+  * > `gh auth login` and make it happy
+
+
+
 
 
 
