@@ -16,10 +16,17 @@
 
 * [ ] Git for Windows, Glint, Github Desktop
 
-
 * [ ] CMake
   * Test with > `cmake --version`, Expect v3.26 or later
   * Else, check `PATH` or install (See [TN4121](./TN4121---Windows-Baseline-Setup))
+
+* [ ] Java & JNI
+  * From: `https://www.java.com/download/ie_manual.jsp`, Select [Offline Installer]
+  * From: `https://www.java.com/en/download/windows_offline.jsp`, Press [Download]
+  * When downloaded, Run `jre-8u391-windows-i586.exe` or later
+    * Check Change Destination, Press [Install]
+    * Press [Change], Install to `E:\Lang\Java\jre-1.8`, Press [Install], ..., Press [Close]
+    
 
 ## Source Code
 
@@ -62,10 +69,36 @@
   * [ ] Set `CMAKE_BUILD_TYPE` to `Debug`
   * [ ] Press [Configure], ..., ...
 ![image](https://github.com/TonyZOtto/ottoZcode/assets/146391472/0ff2c055-a3c9-4290-a3ed-11a29217e90c)
+
+## Third Configuration Pass
+* In GUI:
   * Review results, changing any that need to be changed:
   * Check `BUILD_DOCS`
   * Check `BUILD_EXAMPLES`
+  * Check `BUILD_WITH_DEBUG_INFO`
   * Check `WITH_QT`
+  * Specify `OPENCV_EXTRA_MODULES_PATH` as `E:\Code\GitHub\opencv_contrib`
+  * Press [Configure]
 
+## Fourth Configuration Pass
+* In GUI:
+  * Specify `QT_QMAKE_EXECUTABLE` as `E:\Lang\Qt\6.6.0\mingw_64\bin\qmake.exe`
+  * Specify `Qt6_DIR` as `E:\Lang\Qt\6.6.0`
+  * Specify `CMAKE_INSTALL_PREFIX` as `E:\Lang\OpenCV4`
+  * Press [Configure]
 
+## Fifth Configuration Pass
+* In GUI:
+  * Uncheck `BUILD_JAVA`
+~~  * Specify `Java_JAVA_EXECUTABLE` as `E:\Lang\Java\jre-1.8\bin`~~
+~~  * Specify `OPENCV_JAVA_SOURCE_VERSION` and `OPENCV_JAVA_TARGET_VERSION` to `1.8`~~
+  * Press [Configure]
 
+## Generate
+
+* In GUI:
+  * Press [Generate]
+  * Review `E:/Temp/OpenCV4/Build/CMakeFiles/CMakeOutput.log`
+  * Review `E:/Temp/OpenCV4/Build/CMakeFiles/CMakeError.log`
+  * Fix anything fixable, Press [Generate]
+ 
