@@ -77,7 +77,7 @@
   * Check `BUILD_EXAMPLES`
   * Check `BUILD_WITH_DEBUG_INFO`
   * Check `WITH_QT`
-  * Specify `OPENCV_EXTRA_MODULES_PATH` as `E:\Code\GitHub\opencv_contrib`
+  * Specify `OPENCV_EXTRA_MODULES_PATH` as `E:/Code/GitHub/opencv_contrib/modules` _Note: must be forward / slash_
   * Press [Configure]
 
 ## Fourth Configuration Pass
@@ -93,6 +93,7 @@
 ~~  * Specify `Java_JAVA_EXECUTABLE` as `E:\Lang\Java\jre-1.8\bin`~~
 ~~  * Specify `OPENCV_JAVA_SOURCE_VERSION` and `OPENCV_JAVA_TARGET_VERSION` to `1.8`~~
   * Press [Configure]
+  * Pray for `Configuration Complete` with out errors, else fix and keep trying
 
 ## Generate
 
