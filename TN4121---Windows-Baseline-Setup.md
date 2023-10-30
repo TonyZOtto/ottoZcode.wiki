@@ -128,6 +128,11 @@
     * > `E:`, > `cd \Lang\GitHubCLI`, > `gh --version`, Expect v2.37.0 (2023-10-17) 
   * Add `E:\Lang\GitHubCLI` to `PATH`
   * > `gh auth login` and make it happy
+* ~~CUDA Toolkit SDK~~ _Fails on FYH14X1 Laptop due to old graphics chip_
+  * ~~From `https://developer.nvidia.com/cuda-downloads`, Press [Windows], [X86-64], [10], [local], [Download]
+  * When downloaded, Run
+  * Set Temporary folder to `E:\Temp\CUDA`
+  * Agree, Select `Express`, Press [Next], ..., Press [Finish]~~
 
 
 
@@ -144,7 +149,10 @@
     * Install to `E:\Lang\Microsoft VS Code`, Press [Next]
     * Default Start Menu, Press [Next]
     * Default Tasks, Press [Next], Press [Install], ..., Press [Finish]
-    * 
+  * Windows Device Driver Kit
+    * From [Windows VDK](https://www.microsoft.com/en-us/download/details.aspx?id=11800), Press [Download]
+    
+https://www.microsoft.com/en-us/download/details.aspx?id=11800
 * [ ] g++ & friends
   * Reference: https://www.freecodecamp.org/news/how-to-install-c-and-cpp-compiler-on-windows/
   * [ ] From `https://www.msys2.org/`, Download `msys2-x86_64-20230718.exe`
@@ -156,6 +164,7 @@
   * From MSYS2 Terminal
     * $ `pacman -Syu`, ..., Enter `Y` twice
     * $
+  * Add to PATH: `E:\Lang\Qt\Tools\mingw1120_64\bin`
 * [ ] CMake
 * [ ] Qt6
 
