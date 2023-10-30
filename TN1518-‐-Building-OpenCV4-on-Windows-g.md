@@ -7,7 +7,6 @@
 * [CarpeDiem UK](https://carpediemsystems.co.uk/2022/11/23/compiling-opencv-4-6-0-on-windows-11-vs2022/)
 * [Medium](https://medium.com/csmadeeasy/opencv-c-installation-on-windows-with-mingw-c0fc1499f39)
 
-
 ## Prerequsites
 
 * [ ] gcc & Friends
@@ -99,6 +98,7 @@
   * Check ~~`WITH_CUDA`~~ _CUDA not available on FYH14X1 Laptop_
   * Check ~~`WITH_IPP`~~ _IPP causes missing RunTmChk DLL_
   * Check `WITH_DIRECTX`, `WITH_EIGEN`, `WITH_OPENGL`
+  * Uncheck `BUILD_opencv_videoio` because of missing DLL
   * Press [Configure]
   * Pray for `Configuration Complete` with out errors, else fix and keep trying
 ```
@@ -294,5 +294,8 @@ Configuring done
 * In CMD console:
   * > `E:`
   * > `cd /Temp/OpenCV4/Build`
-  * > `mingw32-make` _For default target:_ `ALL_BUILD`
+  * > `mingw32-make -B` _Build all targets_
   * > ..., ..., 
+  * > `mingw32-make install`
+
+SUCCESS!
