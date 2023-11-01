@@ -8,6 +8,7 @@
       * [ ] Remove: Remove RenameSymbolUnderCursor
       * [ ] Change: Run to `Ctrl+Shift+R`
       * [ ] Set: Rebuild Project to `Ctrl+R`
+      * [ ] Set: DeleteLine to `Ctrl+Del`
   * Text Editor
     * Font & Colors
       * [ ] Font Size: 12
