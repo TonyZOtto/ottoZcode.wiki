@@ -3,6 +3,32 @@
 ## For ottoztony (Tony Otto)
 
 * /Edit/Preferences
-  * C++/File Naming
-    * [ ] Check: Use `#pragma once`
-    * [ ] Uncheck: Lower Case File Names
+  * Environment
+    * Keyboard
+      * [ ] Remove: Remove RenameSymbolUnderCursor
+      * [ ] Change: Run to `Ctrl+Shift+R`
+      * [ ] Set: Rebuild Project to `Ctrl+R`
+  * Text Editor
+    * Font & Colors
+      * [ ] Font Size: 12
+    * Display
+      * [] Uncheck: Display Line Numbers
+  * C++
+    * File Naming
+      * [ ] Check: Use `#pragma once`
+      * [ ] Uncheck: Lower Case File Names
+    * Quick Fixes
+      * **TODO**
+  * Build & Run
+    * General tab
+      * Projects Directory
+        * [ ] Directory: `E:\Code\GitHub`
+      * Build and Run
+        * [ ] Check: Save all files before build
+    * Default Build Properties tab
+        * [ ] Default Build Directory: `/Temp/QtBuild//%{JS: Util.asciify("build-%{Project:Name}-%{Kit:FileSystemName}-%{BuildConfig:Name}")}`
+    * Application Output tab
+      * [ ] Check: Clear old output on a new rum
+      * [ ] Check: Merge stderr and stdout
+    * Compile Output tab 
+      * [] Check: Open Compile Output when building
