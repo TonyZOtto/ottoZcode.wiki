@@ -9,6 +9,7 @@
       * [ ] Change: Run to `Ctrl+Shift+R`
       * [ ] Set: Rebuild Project to `Ctrl+R`
       * [ ] Set: DeleteLine to `Ctrl+Del`
+      * [ ] Set: CopyLineDown to `Alt+Down`
   * Text Editor
     * Font & Colors
       * [ ] Font Size: 12
