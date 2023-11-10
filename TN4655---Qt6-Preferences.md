@@ -10,6 +10,8 @@
       * [ ] Set: Rebuild Project to `Ctrl+R`
       * [ ] Set: DeleteLine to `Ctrl+Del`
       * [ ] Set: CopyLineDown to `Alt+Down`
+      * [ ] Remove: `Ctrl+Q` = EXIT
+      * [ ] Set: Run QMake to `Ctrl+Q`
   * Text Editor
     * Font & Colors
       * [ ] Font Size: 12
