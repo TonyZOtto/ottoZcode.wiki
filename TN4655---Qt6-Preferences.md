@@ -28,12 +28,12 @@
       * Projects Directory
         * [ ] Directory: `E:\Code\GitHub`
       * Build and Run
-        * [ ] Check: Save all files before build
+        * [x] Check: Save all files before build
     * Default Build Properties tab
         * [ ] Default Build Directory: Replace leading `../` with `/Temp/QtBuild/`
         * `/Temp/QtBuild//%{JS: Util.asciify("build-%{Project:Name}-%{Kit:FileSystemName}-%{BuildConfig:Name}")}`
     * Application Output tab
-      * [ ] Check: Clear old output on a new rum
-      * [ ] Check: Merge stderr and stdout
+      * [x] Check: Clear old output on a new rum
+      * [x] Check: Merge stderr and stdout
     * Compile Output tab 
-      * [] Check: Open Compile Output when building
+      * [x] Check: Open Compile Output when building
