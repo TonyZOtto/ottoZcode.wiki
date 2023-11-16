@@ -1,9 +1,14 @@
-# TN4121 Windows Baseline Setup
+# TN4121 Windows Initial Setup
 
 
 ## Baseline
 
-* [x] Chrome
+* [ ] Chrome
+  * [ ] Bing to `Chrome Download`,  Ignore Microsoft begging
+  * [ ] Run downloaded `ChromeSetup.exe`
+    * [ ] Sign in `ottoztony:L358`
+  * [ ] Set as defULT browser
+
 * [ ] ~~VNC~~ _Hold for now_
   * ~~Viewer `https://www.realvnc.com/en/connect/download/viewer/`, Select [Windows], [x64], Press [Download]~~
   * ~~Server `https://www.realvnc.com/en/connect/download/vnc/`, Select [Windows], [x64], Press [Download]~~
