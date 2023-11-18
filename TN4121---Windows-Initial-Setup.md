@@ -18,18 +18,18 @@
 
 * [x] Paragon Partition Manager
 * [x] qBittorrent
-* [x] Google Keep (add to Chrome toolbar)
+* [ ] Google Keep (add to Chrome toolbar)
 * [x] Google Drive for Desktop
   * `https://www.google.com/drive/download/`, press [Download for Desktop]
   * When downloaded, run, press [Install]
   * When installed, press [Launch]
     * Press [Get Started], [Sign In]
-    * Press [Add Folder], add `E:\GDrive`
+    * Press [Add Folder], add `H:\GDrive`
     * Press [Next], [Got It]
     * Check `Pictures` and `Videos`, Press [Next]
     * Press [Next], [Open Drive]
 
-* [x] Gadwin PrintScreen
+* [ ] Gadwin PrintScreen
   * _Preferences_ as desired
   * Note _HotKeys_
     * Full = `PrtSc`
@@ -38,12 +38,12 @@
   * Image - uncheck `Capture Cursor` and `Shadow`
   * Actions
     * Uncheck `Preview`
-    * Capture Folder - `E:\PrtSc`
+    * Capture Folder - `H:\PrtSc`
     * File Template- `%comp-D%Y%m%d-T%H%M%S`
 
 ## Office
 
-* [x] LibreOffice
+* [ ] LibreOffice
 
 ## Social
 
@@ -59,7 +59,7 @@
   * Press [yEd for Windows], Accept, [Download], [OK]
   * When downloaded, Run
     * Press [Next], Accept, [Next]
-    * Install to E:\Lang\yWorks\yEd
+    * Install to H:\Lang\yWorks\yEd
     * Press [Next]*4, ..., [Finish]
 * [ ] InkScape
   * `https://inkscape.org/release/0.92.4/windows/64-bit/`, Press [MSI]
@@ -70,12 +70,12 @@
   * `https://www.fosshub.com/IrfanView.html?dwl=iview462_x64_setup.exe`
     * Click `IRFANVIEW Download`
       * When downloaded, run iview-...exe
-      * Install for all to `E:\Lang\IrfanView\`
+      * Install for all to `H:\Lang\IrfanView\`
       * Press [Next]*4, [Done]
       * **TODO:** Associate JPG, PNG, etc in Windows Settings
     * Click `Plugins Win64`
       * When downloaded, Run
-      * Confirm `E:\Lang\IrfanView\` folder, Press [Next]
+      * Confirm `H:\Lang\IrfanView\` folder, Press [Next]
 * [ ] Vlan Video Player
   * `https://www.videolan.org/vlc/download-windows.html`, Press [Download VLC]
 * [ ] Gimp
@@ -90,7 +90,7 @@
   * `https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.5.8/npp.8.5.8.Installer.x64.exe`
   * When downloaded (fast), Run
     * Press [Next], Accept, [Next]
-    * Install to `E:\Lang\Notepad++`, [Next]
+    * Install to `H:\Lang\Notepad++`, [Next]
     * Defaults, [Next], [Install]
     * [Finish]
 * [ ] git & Glint
@@ -98,7 +98,7 @@
   * Reference: [Git For Windows](https://gitforwindows.org/)
   * At [Git-SCM Windows Download](https://git-scm.com/download/win), Select 64-bit Setup
   * When downloaded, Run
-    * Press [Next], Install to `E:\Lang\Git`
+    * Press [Next], Install to `H:\Lang\Git`
     * Check Desktop Icons, Bash Profile in Shell, Press [Next]*2
     * Select Use Notepad++, Press [Next]
     * Select Override, `main`, Press [Next]
@@ -115,7 +115,7 @@
   * From `https://glint.info/en/download`, Select [Windows x64]
   * When downloaded, Run
     * Select Anyone, Press [Next]
-    * Install to `E:\Lang\Glint`, Press [Install], ..., Press [Finish]
+    * Install to `H:\Lang\Glint`, Press [Install], ..., Press [Finish]
   * **ToDo:** Setup 2 part authentication
 * Github Desktop
   * Reference: [Github Docs](https://docs.github.com/en/enterprise-cloud@latest/desktop/installing-and-authenticating-to-github-desktop/installing-github-desktop)
@@ -129,14 +129,14 @@
   * From: `https://github.com/cli/cli/releases/tag/v2.37.0` or later
   * Download: `https://github.com/cli/cli/releases/download/v2.37.0/gh_2.37.0_windows_amd64.msi` or later
   * When downloaded, Run, Press [Next]
-    * Install to: `E:\Lang\GitHubCLI`, Press [Next], [Install], ..., [Finish]
-    * > `E:`, > `cd \Lang\GitHubCLI`, > `gh --version`, Expect v2.37.0 (2023-10-17) 
-  * Add `E:\Lang\GitHubCLI` to `PATH`
+    * Install to: `H:\Lang\GitHubCLI`, Press [Next], [Install], ..., [Finish]
+    * > `H:`, > `cd \Lang\GitHubCLI`, > `gh --version`, Expect v2.37.0 (2023-10-17) 
+  * Add `H:\Lang\GitHubCLI` to `PATH`
   * > `gh auth login` and make it happy
 * ~~CUDA Toolkit SDK~~ _Fails on FYH14X1 Laptop due to old graphics chip_
   * ~~From `https://developer.nvidia.com/cuda-downloads`, Press [Windows], [X86-64], [10], [local], [Download]
   * When downloaded, Run
-  * Set Temporary folder to `E:\Temp\CUDA`
+  * Set Temporary folder to `H:\Temp\CUDA`
   * Agree, Select `Express`, Press [Next], ..., Press [Finish]~~
 
 
@@ -151,7 +151,7 @@
   * `https://go.microsoft.com/fwlink/?LinkID=534107`, Automatic Download
   * Run `VSCodeUserSetup`... .exe
     * Accept, Press [Next]
-    * Install to `E:\Lang\Microsoft VS Code`, Press [Next]
+    * Install to `H:\Lang\Microsoft VS Code`, Press [Next]
     * Default Start Menu, Press [Next]
     * Default Tasks, Press [Next], Press [Install], ..., Press [Finish]
   * Windows Device Driver Kit
@@ -162,14 +162,14 @@ https://www.microsoft.com/en-us/download/details.aspx?id=11800
   * Reference: https://www.freecodecamp.org/news/how-to-install-c-and-cpp-compiler-on-windows/
   * [ ] From `https://www.msys2.org/`, Download `msys2-x86_64-20230718.exe`
   * [ ] When downloaded, Run, Press [Next], 
-    * Install to `E:\Lang\MSYS2`, Press [Next]
+    * Install to `H:\Lang\MSYS2`, Press [Next]
     * Default shortcut, Press [Next], ...
     * Press [Next], Check Run, [Finish]
     * **Warning:** This run didn't work; From Start Menu Search, Type MSYS, Select `MSYS2 MSYS` and Run as Administrator
   * From MSYS2 Terminal
     * $ `pacman -Syu`, ..., Enter `Y` twice
     * $
-  * Add to PATH: `E:\Lang\Qt\Tools\mingw1120_64\bin`
+  * Add to PATH: `H:\Lang\Qt\Tools\mingw1120_64\bin`
 * [ ] CMake
 * [ ] Qt6
 
