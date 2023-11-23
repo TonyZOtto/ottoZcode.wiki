@@ -6,9 +6,10 @@
   * Environment
     * Keyboard
       * [ ] Remove: `Alt+R`, `Ctrl+Q` _(EXIT)_
-      * [ ] Change: RenameSymbolUnderCursor to `Alt+R`
-      * [ ] Change: ProjectExplorer/Run to `Ctrl+Shift+R`
-      * [ ] Set: Rebuild Project to `Ctrl+R`
+      * [ ] Change: RenameSymbolUnderCursor to `Ctrl+Shift+R`
+      * [ ] Change: ProjectExplorer/Run _(Build Changes & Run)_ to `Ctrl+R`
+      * [ ] Leave: Build Project _(Changes)_ as `Ctrl+B`
+      * [ ] Set: Rebuild Project _(ALL)_ to `Alt+B`
       * [ ] Set: DeleteLine to `Ctrl+Del`
       * [ ] Set: CopyLineDown to `Alt+Down`
       * [ ] Set: Run QMake to `Ctrl+Q`
