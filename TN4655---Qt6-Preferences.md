@@ -5,18 +5,18 @@
 * /Edit/Preferences
   * Environment
     * Keyboard
-      * [ ] Remove: Remove RenameSymbolUnderCursor
-      * [ ] Change: Run to `Ctrl+Shift+R`
+      * [ ] Remove: `Alt+R`, `Ctrl+Q` _(EXIT)_
+      * [ ] Change: RenameSymbolUnderCursor to `Alt+R`
+      * [ ] Change: ProjectExplorer/Run to `Ctrl+Shift+R`
       * [ ] Set: Rebuild Project to `Ctrl+R`
       * [ ] Set: DeleteLine to `Ctrl+Del`
       * [ ] Set: CopyLineDown to `Alt+Down`
-      * [ ] Remove: `Ctrl+Q` = EXIT
       * [ ] Set: Run QMake to `Ctrl+Q`
   * Text Editor
     * Font & Colors
       * [ ] Font Size: 12
     * Display
-      * [] Uncheck: Display Line Numbers
+      * [] ~~Uncheck:~~ Display Line Numbers
   * C++
     * File Naming
       * [ ] Check: Use `#pragma once`
