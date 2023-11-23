@@ -16,12 +16,13 @@
     * Font & Colors
       * [ ] Font Size: 12
     * Display
-      * [] ~~Uncheck:~~ Display Line Numbers
+      * ~~Uncheck:~~ Display Line Numbers
   * C++
     * File Naming
       * [ ] Check: Use `#pragma once`
       * [ ] Uncheck: Lower Case File Names
     * Quick Fixes
+      * 
       * **TODO**
   * Build & Run
     * General tab
