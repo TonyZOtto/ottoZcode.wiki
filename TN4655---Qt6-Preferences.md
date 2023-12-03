@@ -23,8 +23,12 @@
       * [ ] Check: Use `#pragma once`
       * [ ] Uncheck: Lower Case File Names
     * Quick Fixes
-      * 
-      * **TODO**
+      * Getter name: `<name>`
+      * Setter name: `<name>`
+      * Setter parameter name: `new_<name>`
+      * Reset name: `reset_<name>`
+      * Signal name: `changed_<name>`
+      * Member variable name: `m<Name>`
   * Build & Run
     * General tab
       * Projects Directory
@@ -32,8 +36,8 @@
       * Build and Run
         * [x] Check: Save all files before build
     * Default Build Properties tab
-        * [ ] Default Build Directory: Replace leading `../` with `/Temp/QtBuild/`
-        * `/Temp/QtBuild//%{JS: Util.asciify("build-%{Project:Name}-%{Kit:FileSystemName}-%{BuildConfig:Name}")}`
+        * [ ] Default Build Directory: Replace leading `../` with `/Temp/`
+        * `/Temp/%{JS: Util.asciify("build-%{Project:Name}-%{Kit:FileSystemName}-%{BuildConfig:Name}")}`
     * Application Output tab
       * [x] Check: Clear old output on a new rum
       * [x] Check: Merge stderr and stdout
