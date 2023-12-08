@@ -37,5 +37,6 @@
 * [TN3958 - Ubuntu Installation](TN3958---Ubuntu-Installation)
 * [TN4121 - Windows Baseline Setup](TN1324---Windows-Baseline-Setup)
 * [TM4655 - Qt6 Preferences](TN4655---Qt6-Preferences)
+* [TN3381 - Qt6 Application Classes](TN---Qt6-Application-Classes)
 * [TN4663 - Host Machines](TN4663---Host-Machines)
 
