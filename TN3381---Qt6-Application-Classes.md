@@ -11,6 +11,11 @@
 
 ## Classes
 
+_Note:_ Even though all these classes are `QObject`s, as applications, they are the top level object. 
+So `QObject` `parent`s are not specified; instead, `int argc, char **argv` are the arguments. 
+These are available for [static] `QCoreApplication::arguments()`'s `QStringList` result 
+and can be parsed using `QCommandLineParser`.
+
 ### QCoreApplication
   * Qt Core
   * : QObject
