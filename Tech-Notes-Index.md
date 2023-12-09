@@ -30,6 +30,10 @@
 
 * [TM4655 - Qt6 Preferences](TN4655---Qt6-Preferences)
 
+### Third Party Development
+
+* [TN6987 - Developer Guides](TN6987-3rdPartyDeveloperGuides)
+
 ## Numerical
 
 * [TN1324 - Ubuntu Baseline Setup](TN1324---Ubuntu-Baseline-Setup)
@@ -39,4 +43,5 @@
 * [TN4121 - Windows Baseline Setup](TN1324---Windows-Baseline-Setup)
 * [TM4655 - Qt6 Preferences](TN4655---Qt6-Preferences)
 * [TN4663 - Host Machines](TN4663---Host-Machines)
+* [TN6987 - Developer Guides](TN6987-3rdPartyDeveloperGuides)
 
