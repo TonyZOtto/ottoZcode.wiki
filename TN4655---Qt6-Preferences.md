@@ -8,6 +8,7 @@
       * [ ] Remove: `Alt+R`, `Ctrl+Q` _(EXIT)_
       * [ ] Change: RenameSymbolUnderCursor to `Ctrl+Shift+R`
       * [ ] Change: ProjectExplorer/Run _(Build Changes & Run)_ to `Ctrl+R`
+      * [ ] Change: FollowSymbolUnderCursorInNextSplit and JumpToFileUnderCursorInNextSplit from `Ctrl+E, F2` to `Ctrl+F2`
       * [ ] Leave: Build Project _(Changes)_ as `Ctrl+B`
       * [ ] Set: Rebuild Project _(ALL)_ to `Alt+B`
       * [ ] Set: DeleteLine to `Ctrl+Del`
