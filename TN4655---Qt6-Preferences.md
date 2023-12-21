@@ -44,3 +44,16 @@
       * [x] Check: Merge stderr and stdout
     * Compile Output tab 
       * [x] Check: Open Compile Output when building
+
+### Qt Creator Plugins
+
+* /Help/About Plugins...
+  * Navigate to `Utility`
+    * Check `ToDo`
+    * Restart Qt Creator
+  * Then, /Edit/Preferences...
+    * Select `ToDo`
+      * Add keywords if you like
+      * Select Whole project if you like
+  * Press `OK`
+
