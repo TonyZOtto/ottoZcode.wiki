@@ -16,9 +16,18 @@
       * [ ] Set: Run QMake to `Ctrl+Q`
   * Text Editor
     * Font & Colors
-      * [ ] Font Size: 12
+      * Font
+        * [ ] Family: Source Code Pro
+        * [ ] Font Size: 12
+      * Color Scheme
+        * [ ] Scheme: Qt Creator Dark
+        * [Copy...] to Qt Creator Dark Tony
+          * Select Parentheses, Foreground
+            * Select 'Brick Red' HTML: `#AA0000`, OK
+          * Check Bold
+          * Press Background Unset
     * Display
-      * ~~Uncheck:~~ Display Line Numbers
+      * Check: Display Line Numbers
   * C++
     * File Naming
       * [ ] Check: Use `#pragma once`
