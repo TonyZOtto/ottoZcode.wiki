@@ -6,19 +6,18 @@
   * Environment
     * Keyboard
       * [ ] Remove: `Alt+R`, `Ctrl+Q` _(EXIT)_
-      * [ ] Change: RenameSymbolUnderCursor to `Ctrl+Shift+R`
-      * [ ] Change: ProjectExplorer/Run _(Build Changes & Run)_ to `Ctrl+R`
       * [ ] Change: FollowSymbolUnderCursorInNextSplit and JumpToFileUnderCursorInNextSplit from `Ctrl+E, F2` to `Ctrl+F2`
-      * [ ] Leave: Build Project _(Changes)_ as `Ctrl+B`
-      * [ ] Set: Rebuild Project _(ALL)_ to `Alt+B`
+      * [ ] Leave: Project Explorer/Build Project _(Changes)_ as `Ctrl+B`
+      * [ ] Set: Project Explorer/Rebuild Project _(ALL)_ to `Ctrl+Alt+B`
       * [ ] Set: DeleteLine to `Ctrl+Del`
-      * [ ] Set: CopyLineDown to `Alt+Down`
+      * [ ] Set: CopyLineDown to `Ctrl+Down`
       * [ ] Set: Run QMake to `Ctrl+Q`
   * Text Editor
     * Font & Colors
       * Font
         * [ ] Family: Source Code Pro
         * [ ] Font Size: 12
+        * [ ] _Laptop_: Maybe Zoom >100%
       * Color Scheme
         * [ ] Scheme: Qt Creator Dark
         * [Copy...] to Qt Creator Dark Tony
@@ -33,21 +32,22 @@
       * [ ] Check: Use `#pragma once`
       * [ ] Uncheck: Lower Case File Names
     * Quick Fixes
+      * Uncheck: In cpp file twice
       * Getter name: `<name>`
       * Setter name: `<name>`
       * Setter parameter name: `new_<name>`
       * Reset name: `reset_<name>`
       * Signal name: `changed_<name>`
-      * Member variable name: `m<Name>`
+      * Member variable name: `m_<name>`
   * Build & Run
     * General tab
       * Projects Directory
-        * [ ] Directory: `E:\Code\GitHub`
+        * [ ] Directory: `H:\Code\GitHub` or `C:\GitHub`
       * Build and Run
         * [x] Check: Save all files before build
     * Default Build Properties tab
-        * [ ] Default Build Directory: Replace leading `../` with `/Temp/`
-        * `/Temp/%{JS: Util.asciify("build-%{Project:Name}-%{Kit:FileSystemName}-%{BuildConfig:Name}")}`
+        * [ ] Default Build Directory: Replace leading `../` with `/QtTemp/`
+        * `/QtTemp/%{JS: Util.asciify("build-%{Project:Name}-%{Kit:FileSystemName}-%{BuildConfig:Name}")}`
     * Application Output tab
       * [x] Check: Clear old output on a new rum
       * [x] Check: Merge stderr and stdout
@@ -62,7 +62,7 @@
     * Restart Qt Creator
   * Then, /Edit/Preferences...
     * Select `ToDo`
-      * Add keywords if you like
-      * Select Whole project if you like
+      * Add keywords if you like (such as MUSTDO Error #AA0000)
+      * Select Whole Active Project if you like
   * Press `OK`
 
