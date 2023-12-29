@@ -7,6 +7,7 @@
     * Keyboard
       * [ ] Remove: `Alt+R`, `Ctrl+Q` _(EXIT)_
       * [ ] Change: FollowSymbolUnderCursorInNextSplit and JumpToFileUnderCursorInNextSplit from `Ctrl+E, F2` to `Ctrl+F2`
+      * [ ] Change: QtCreator/GoToNextSplit to `Ctrl+F1`
       * [ ] Leave: Project Explorer/Build Project _(Changes)_ as `Ctrl+B`
       * [ ] Set: Project Explorer/Rebuild Project _(ALL)_ to `Ctrl+Alt+B`
       * [ ] Set: DeleteLine to `Ctrl+Del`
