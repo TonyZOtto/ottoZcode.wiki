@@ -19,13 +19,16 @@
         * [ ] Family: Source Code Pro
         * [ ] Font Size: 12
         * [ ] _Laptop_: Maybe Zoom >100%
-      * Color Scheme
-        * [ ] Scheme: Qt Creator Dark
-        * [Copy...] to Qt Creator Dark Tony
-          * Select Parentheses, Foreground
-            * Select 'Brick Red' HTML: `#AA0000`, OK
-          * Check Bold
-          * Press Background Unset
+        * Color Scheme
+          * [ ] Scheme: Qt Creator Dark
+          * [Copy...] to Qt Creator Dark Tony
+            * Select `Parentheses`, Foreground, Set 'Brick Red' `#AA0000`, OK
+              * Check Bold
+              * Press Background Unset
+            * Select `Selection`, Foreground, Set 'Full White' `#FFFFFF`, OK
+              * Press Background, Set 'Dark Blue' `#00007F`, OK
+    * Behavior
+      * Uncheck: Enable built-in camel case navigation (`Alt+n`)
     * Display
       * Check: Display Line Numbers
   * C++
