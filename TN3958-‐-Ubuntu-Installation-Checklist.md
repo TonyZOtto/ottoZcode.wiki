@@ -22,7 +22,13 @@
 
 ## Initial Setup
 
-* Boot from primary disk, select desired Ubuntu system
-  * [ ] Update to current
-  * [ ] Create User Accounts [wiki](User-Accounts)
-  * [ ] ...TBD
+* Boot from primary disk 
+  * Update
+    * [ ] $ `sudo apt update`
+    * [ ] $ `sudo apt upgrade`
+  * Create User Accounts [wiki](User-Accounts)
+  * Install lxqt desktop
+    * Reference: [LinuxHow](https://linux.how2shout.com/install-lxqt-desktop-environment-on-ubuntu-22-04-20-04-linux/)
+    * [ ] $ `sudo apt install task-lxqt-desktop`
+    * [ ] $ `sudo apt install lxqt`
+    * [ ] $ `sudo reboot`
