@@ -9,6 +9,7 @@
 
 * [TN1357 - Infrastructure](TN1357---Infrastructure)
   * [TN4663 - Host Machines](TN4663---Host-Machines)
+  * [TN9264 - Typical Users](TN4663---Typical-Users)
 
 ### Installation
 
