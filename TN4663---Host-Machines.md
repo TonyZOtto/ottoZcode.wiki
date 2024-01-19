@@ -4,8 +4,14 @@
 ## Hales
 
 * HP EliteDesk 800
+* Intel Core i5-6500T 
+  * 2.50GHz 4 Core
+  * L1 Data Cache: 4 * 128KB
+  * L1 Instruction Cache: 4 * 128KB
+  * L2 Cache: 4 * 1024KB
+  * L3 Cache: 1 * 6MB
 * 16GB RAM
-* 1TB SSD
+* 1TB SSD - Model: HGST HTS725050A7E630
   1. BOOT 523MB FAT /dev/sda1 EFI-System
   2. 134MB /dev/sda2 Windows-Reserved
   3. 65GB NTFS /dev/sda3 'HalesWinSys' Basic-Data [423AC8E73AC8D8D5]
@@ -16,4 +22,6 @@
   * KDE Plasma 5.24.7
   * KDE Framework 5.92.0
   * KDE Qt 5.15.3
+
+
 
