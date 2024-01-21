@@ -9,9 +9,9 @@
       * [ ] Change: FollowSymbolUnderCursorInNextSplit and JumpToFileUnderCursorInNextSplit from `Ctrl+E, F2` to `Ctrl+F2`
       * [ ] Change: QtCreator/GoToNextSplit to `Ctrl+F1`
       * [ ] Leave: Project Explorer/Build Project _(Changes)_ as `Ctrl+B`
-      * [ ] Set: Project Explorer/Rebuild Project _(ALL)_ to `Ctrl+Alt+B`
+      * [ ] Set: Project Explorer/Rebuild Project _(ALL)_ to `Ctrl+Shift+B`, Removing conflicts
       * [ ] Set: DeleteLine to `Ctrl+Del`
-      * [ ] Set: CopyLineDown to `Ctrl+Down`
+      * [ ] Set: CopyLineDown to `Ctrl+Down`, Removing ViewLineDown
       * [ ] Set: Run QMake to `Ctrl+Q`
   * Text Editor
     * Font & Colors
@@ -20,8 +20,8 @@
         * [ ] Font Size: 12
         * [ ] _Laptop_: Maybe Zoom >100%
         * Color Scheme
-          * [ ] Scheme: Qt Creator Dark
-          * [Copy...] to Qt Creator Dark Tony
+          * [ ] Scheme: Intellij IDEA _Trying_
+          * [Copy...] to IDEA Tony
             * Select `Parentheses`, Foreground, Set 'Brick Red' `#AA0000`, OK
               * Check Bold
               * Press Background Unset
@@ -46,7 +46,7 @@
   * Build & Run
     * General tab
       * Projects Directory
-        * [ ] Directory: `H:\Code\GitHub` or `C:\GitHub`
+        * [ ] Directory: `/home/code/repo`
       * Build and Run
         * [x] Check: Save all files before build
     * Default Build Properties tab
