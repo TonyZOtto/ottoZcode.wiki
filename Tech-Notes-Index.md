@@ -10,6 +10,7 @@
 * [TN1357 - Infrastructure](TN1357---Infrastructure)
   * [TN4663 - Host Machines](TN4663---Host-Machines)
   * [TN9264 - Typical Users](TN9264---Typical-Users)
+  * [TN3733 - Pistol Setup](TN3733---Pistol-Setup)
 
 ### Installation
 
@@ -38,6 +39,7 @@
 * [TN1324 - Ubuntu Baseline Setup](TN1324---Ubuntu-Baseline-Setup)
 * [TN1357 - Infrastructure](TN1357---Infrastructure)
 * [TN3381 - Qt6 Application Classes](TN3381---Qt6-Application-Classes)
+* [TN3733 - Pistol Setup](TN3733---Pistol-Setup)
 * [TN3958 - Ubuntu Installation](TN3958---Ubuntu-Installation)
 * [TN4121 - Windows Baseline Setup](TN1324---Windows-Baseline-Setup)
 * [TM4655 - Qt6 Preferences](TN4655---Qt6-Preferences)
