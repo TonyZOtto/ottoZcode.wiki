@@ -2,10 +2,29 @@
 # Pistol Setup
 
 ## Hardware
-* Lenovo 
-* Processor: Intel i3
+* Lenovo V15 G4 IRU
+  * Product # 83A100EGUS
+  * Model #83A1
+  * BIOS Version: MCCN24WW 9/4/23, UEFI mode
+  * SKU: LENOVO_MT_83A1_BU_idea_FM_V15 G4 IRU
+
+
+* Processor: Intel Core i3-1315u
+  * 1.200 GHz
+  * 6 cores
+  * 8 logical processors
+* Memory
+  * Physical: 24GB DDR4
+  * Virtual: 28GB
+  * Page File: 4GB C:\pagefike.sys
+* Storage
+  * 1TB SSD
+    * Kensington #SNV251000G
 
 ## OS
+* Microsoft Windows 11 Pro
+  * v10.0 Build 22621
+
 
 ## Bloatware
 
@@ -25,7 +44,21 @@
 
 ## Initial Setup
 
+### Baseline Software
 - [ ] Chrome web browser
 - [ ] Paragon Partition Manager
 - [ ] TBD
 - [ ] H:\Home2 
+
+### Disk Partitions
+1. Boot
+2. [ ] PistolWinSys 384GB
+3. [ ] PistolHome 64GB
+4. [ ] PistolUStud 512GB
+
+## Development Environment
+
+### Windows
+
+### Ubuntu Studio
+
