@@ -51,14 +51,21 @@
 - [ ] H:\Home2 
 
 ### Disk Partitions
-1. Boot
-2. [ ] PistolWinSys 384GB
-3. [ ] PistolHome 64GB
-4. [ ] PistolUStud 512GB
+1. GPT Reserved 
+2. GPT Reserved SYSTEM_DRV 260MB
+3. [ ] PistolWinSys 384GB NTFS C:\
+4. [ ] PistolHome 64GB NTFS shared H:\ /home
+5. [ ] PistolUStud 481GB
+6. GPT Reserved WINRE_DRV 2GB NTFS
 
 ## Development Environment
 
 ### Windows
+- [ ] Qt6 Bare-bones Install
+  * 
+* OpenCV4 
+  - [ ] Windows binaries
+  - [ ] Build from Source: TNTBD
 
 ### Ubuntu Studio
-
+- [ ] Qt6 Full Install
