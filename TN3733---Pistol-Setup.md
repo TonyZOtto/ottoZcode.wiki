@@ -5,6 +5,8 @@
 * Lenovo V15 G4 IRU
   * Product # 83A100EGUS
   * Model #83A1
+  * Support: V15 G4 IRU Type:83A1
+  * Serial #PF4MJQBD
   * BIOS Version: MCCN24WW 9/4/23, UEFI mode
   * SKU: LENOVO_MT_83A1_BU_idea_FM_V15 G4 IRU
 
