@@ -3,8 +3,8 @@
 
 ## Linux System
 
-* Full Name: Jane Tourist
-* User Name: toorist
+* Full Name: Alan Turing
+* User Name: tooring
 * Password: Lower T,O,O,R
 
 ## Windows System
