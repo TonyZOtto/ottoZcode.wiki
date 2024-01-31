@@ -1,5 +1,5 @@
 ## TechNote 4663
-# Host 'Hales' HP EliteDesk
+# 'Hales' HP EliteDesk
 
 ## Hardware
 
@@ -10,10 +10,10 @@
 ## Partitions
 
 * Boot: 500MB FAT32 Windows Boot Manager 
-* Windows Reserved: 128MB [sda2]
-* `HalesWinSys`: 60GB - NTFS Windows System [C:\ sda3]
-* `HalesHome2`: 31GB - NTFS Home2 Data [H:\ sda4]
-* `HalesNixSys`: 373GB - ext4 Ubuntu Studio root [sda5?]
+* ? Windows Reserved: 128MB [sda2]
+* `LoudonWinSys`: 260GB - NTFS Windows System [C:\ sda3]
+* `LoudonHome2`: 32GB - NTFS Shared [S:\ sda4]
+* `LoudonNixSys`: 188GB - ext4 Ubuntu Studio root [sda5?]
 
 ## BIOS
 
