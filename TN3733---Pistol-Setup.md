@@ -20,7 +20,7 @@
   * Virtual: 28GB
   * Page File: 4GB C:\pagefike.sys
 * Storage
-  * 1TB SSD
+  * 465GB SSD _???_
     * Kensington #SNV251000G
 
 ## OS
@@ -50,14 +50,14 @@
 - [ ] Chrome web browser
 - [ ] Paragon Partition Manager
 - [ ] TBD
-- [ ] H:\Home2 
+- [ ] S:\Home2
 
 ### Disk Partitions
 1. GPT Reserved 
 2. GPT Reserved SYSTEM_DRV 260MB
-3. [ ] PistolWinSys 384GB NTFS C:\
-4. [ ] PistolHome 64GB NTFS shared H:\ /home
-5. [ ] PistolUStud 481GB
+3. [ ] PistolWinSys 250GB NTFS C:\
+4. [ ] PistolHome 32GB NTFS shared S:\ /home/shared
+5. [ ] PistolUStud 183GB ext4 root 
 6. GPT Reserved WINRE_DRV 2GB NTFS
 
 ## Development Environment
