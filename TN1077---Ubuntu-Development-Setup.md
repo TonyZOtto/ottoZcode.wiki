@@ -3,6 +3,7 @@
 This will guide setup of base line Linux software for a new installation.
 
 * [ ] Snap - ensure `snapd` is available
+  * $ `sudo apt upgrade`
   * $ `sudo apt update`
   * $ `sudo apt install snapd`
 
@@ -10,13 +11,13 @@ This will guide setup of base line Linux software for a new installation.
   * Reference: [Linuxize](https://linuxize.com/post/how-to-install-gcc-compiler-on-ubuntu-18-04/)
   * $ `sudo apt install build-essential`
 
-* [ ] git & Glint
+* [ ] git & SmartGit
   * Reference: [G4G](https://www.geeksforgeeks.org/how-to-install-configure-and-use-git-on-ubuntu/)
   * $ `sudo apt-get install git'
-  * Reference: [git-scm](https://glint.info/en/)
-  * Reference: [SnapCr](https://snapcraft.io/glint)
-    * click [Install]
-  * $ `sudo snap install glint`
+  * Reference: [idroot](https://idroot.us/install-smartgit-ubuntu-20-04/)
+  * $ `sudo add-apt-repository ppa:eugenesan/ppa`
+  * $ `sudo apt update`
+  * $ `sudo apt install smartgit`
 
 * [ ] Qt
   * For Qt Creator and Libraries
