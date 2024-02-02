@@ -98,7 +98,7 @@
   * Reference: [Git For Windows](https://gitforwindows.org/)
   * At [Git-SCM Windows Download](https://git-scm.com/download/win), Select 64-bit Setup
   * When downloaded, Run
-    * Press [Next], Install to `H:\Lang\Git`
+    * Press [Next], Install to `C:\home\code\Lang\Git`
     * Check Desktop Icons, Bash Profile in Shell, Press [Next]*2
     * Select Use Notepad++, Press [Next]
     * Select Override, `main`, Press [Next]
@@ -112,10 +112,10 @@
     * Default Enables twice, Press [Next], Press **[Install]**
     * Press [Finish] and view Release Notes
   * Reference: 
-  * From `https://glint.info/en/download`, Select [Windows x64]
-  * When downloaded, Run
-    * Select Anyone, Press [Next]
-    * Install to `H:\Lang\Glint`, Press [Install], ..., Press [Finish]
+  * From `https://www.syntevo.com/smartgit/download/`, Select [Download for Windows x64]
+  * When downloaded, Extract in place
+    * Run Setup Application
+    * Install to `C:\home\code\lang\SmartGit`, Press [Next]*2 [Install], ..., Press [Finish]
   * **ToDo:** Setup 2 part authentication
 * Github Desktop
   * Reference: [Github Docs](https://docs.github.com/en/enterprise-cloud@latest/desktop/installing-and-authenticating-to-github-desktop/installing-github-desktop)
