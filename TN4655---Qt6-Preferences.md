@@ -8,8 +8,9 @@
       * [ ] Remove: `Alt+R`, `Ctrl+Q` _(EXIT)_
       * [ ] Change: FollowSymbolUnderCursorInNextSplit and JumpToFileUnderCursorInNextSplit from `Ctrl+E, F2` to `Ctrl+F2`
       * [ ] Change: QtCreator/GoToNextSplit to `Ctrl+F1`
-      * [ ] Leave: Project Explorer/Build Project _(Changes)_ as `Ctrl+B`
-      * [ ] Set: Project Explorer/Rebuild Project _(ALL)_ to `Ctrl+Shift+B`, Removing conflicts
+      * [ ] Set: Project Explorer/Build Project _(Changes)_ as `Ctrl+B`
+      * [ ] Set: Project Explorer/Build Project Only as `Alt+B`
+      * [ ] Set: Project Explorer/Rebuild Session to `Ctrl+Shift+B`, Removing conflicts
       * [ ] Set: DeleteLine to `Ctrl+Del`
       * [ ] Set: CopyLineDown to `Ctrl+Down`, Removing ViewLineDown
       * [ ] Set: Run QMake to `Ctrl+Q`
@@ -20,8 +21,8 @@
         * [ ] Font Size: 12
         * [ ] _Laptop_: Maybe Zoom >100%
         * Color Scheme
-          * [ ] Scheme: Intellij IDEA _Trying_
-          * [Copy...] to IDEA Tony
+          * [ ] Scheme: Default Classic _Trying_
+          * [Copy...] to Default Classic Tony
             * Select `Parentheses`, Foreground, Set 'Brick Red' `#AA0000`, OK
               * Check Bold
               * Press Background Unset
