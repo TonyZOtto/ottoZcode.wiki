@@ -10,6 +10,7 @@ This will guide setup of base line Linux software for a new installation.
 * [ ] gcc & friends
   * Reference: [Linuxize](https://linuxize.com/post/how-to-install-gcc-compiler-on-ubuntu-18-04/)
   * $ `sudo apt install build-essential`
+  * $ `sudo apt install libxcb-cursor0` _Note: New Qt6.5+ prerequisite._
 
 * [ ] git & SmartGit
   * Reference: [G4G](https://www.geeksforgeeks.org/how-to-install-configure-and-use-git-on-ubuntu/)
