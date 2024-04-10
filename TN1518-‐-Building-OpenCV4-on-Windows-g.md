@@ -1,4 +1,4 @@
-# TN1518 - Building OpenCV4 on Windows g++
+# TN1518 - Building OpenCV4 on Windows g++ for Qt6
 
 ## References
 
@@ -13,7 +13,9 @@
   * Test with > `gcc --version`, `g++ --version`, `gdb --version`, Expect v13.2 or later
   * Else, check `PATH` or install (See [TN4121](./TN4121---Windows-Baseline-Setup))
 
-* [ ] Git for Windows, Glint, Github Desktop
+* [ ] Git for Windows, SmartGit, Github Desktop
+
+* [ ] Qt v6.7 or later
 
 * [ ] CMake
   * Test with > `cmake --version`, Expect v3.26 or later
@@ -24,29 +26,29 @@
   * From: `https://www.java.com/en/download/windows_offline.jsp`, Press [Download]
   * When downloaded, Run `jre-8u391-windows-i586.exe` or later
     * Check Change Destination, Press [Install]
-    * Press [Change], Install to `E:\Lang\Java\jre-1.8`, Press [Install], ..., Press [Close]
+    * Press [Change], Install to `\Lang\Java\jre-1.8`, Press [Install], ..., Press [Close]
     
 
 ## Source Code
 
 [ ] Either download or fork and clone repository:
 
-* Download ZIP
+### Download ZIP
   * From: [Github OpenCV Releases](https://github.com/opencv/opencv/releases/tag/4.5.1) or later
   * Download: [Source v4.5.1 Zip](https://github.com/opencv/opencv/archive/refs/tags/4.5.1.zip) or later
   * When download complete, extract to `E:\Home\Code\OpenCV`
 
-* Repository
-  * From:
+### Fork Repository
+  * From: `https://github.com/opencv/opencv`
   * Select `New Fork`
     * ...
     * Uncheck `Save v4.x only`
     * Press [Create Fork]
   * Open CMD Console
-    * > `E:`, > `cd \Code\GitHub`
+    * > `cd \code\repo\GitHub`
     * > `gh repo clone TonyZOtto/opencv`
 
-* Repeat for opencv_contrib
+### Repeat for opencv_contrib
 
 ## Initial Configuration
 
