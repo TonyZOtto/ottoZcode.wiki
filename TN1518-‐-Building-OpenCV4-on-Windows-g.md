@@ -11,7 +11,7 @@
 
 * [ ] gcc & Friends
   * Test with > `gcc --version`, `g++ --version`, `gdb --version`, Expect v13.2 or later
-  * Else, check `PATH` or install (See [TN4121](./TN4121---Windows-Baseline-Setup))
+  * Else, add `C:\Qt\Tools\mingw1310_64\bin` to PATH.
 
 * [ ] Git for Windows, SmartGit, Github Desktop
 
