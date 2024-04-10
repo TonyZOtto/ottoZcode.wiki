@@ -53,15 +53,15 @@
 ## Initial Configuration
 
 * [ ] Open CMD Console
-  * [ ] > `E:`
-  * [ ] > `E:\Lang\Qt\Tools\CMake_64\bin`
+  * [ ] > `cd \Qt\Tools\CMake_64\bin`
 * [ ] Run > `cmake-gui`
-  * [ ] Set source code to: `E:/Code/GitHub/opencv`
-  * [ ] Set binary directory to: `E:/Temp/OpenCV4/Build`
+  * [ ] Set source code to: `/home/code/repo/opencv`
+  * [ ] Set binary directory to: `/home/code/temp/OpenCV4/Build`
   * [ ] Press [Configure]
     * Select `MinGW Makefiles` and default `Use Native Compilers`
     * Press [Finish]
-![image](https://github.com/TonyZOtto/ottoZcode/assets/146391472/eef73daf-2bf0-4fd8-ba3b-61a87b4c2e1a)
+![image](https://github.com/TonyZOtto/ottoZcode/assets/146391472/4919a9dc-cb32-492a-bd88-7405b1c7a5ab)
+
 
 ## Second Configuration Pass
 
