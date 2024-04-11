@@ -99,7 +99,7 @@
   * Check `BUILD_JPEG`, `BUILD_PNG`, `BUILD_WITH_DEBUG_INFO`
   * Check `ENABLE_PRECOMPILED_HEADERS`, `CV_ENABLE_INTRINSICS`
   * Check ~~`WITH_CUDA`~~ _CUDA not available on FYH14X1 Laptop_
-  * Check ~~`WITH_IPP`~~ _IPP causes missing RunTmChk DLL_
+  * **Uncheck** `WITH_IPP` _IPP causes missing RunTmChk DLL_
   * Check `WITH_DIRECTX`, `WITH_EIGEN`, `WITH_OPENGL`
   * Uncheck `BUILD_opencv_videoio` because of missing DLL
   * Press [Configure]
