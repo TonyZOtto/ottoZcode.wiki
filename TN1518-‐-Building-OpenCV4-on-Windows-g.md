@@ -36,7 +36,7 @@
 ### Download ZIP
   * From: [Github OpenCV Releases](https://github.com/opencv/opencv/releases/tag/4.5.1) or later
   * Download: [Source v4.5.1 Zip](https://github.com/opencv/opencv/archive/refs/tags/4.5.1.zip) or later
-  * When download complete, extract to `E:\Home\Code\OpenCV`
+  * When download complete, extract to `\home\code\repo\OpenCV`
 
 ### Fork Repository
   * From: `https://github.com/opencv/opencv`
@@ -45,7 +45,7 @@
     * Uncheck `Save v4.x only`
     * Press [Create Fork]
   * Open CMD Console
-    * > `cd \code\repo\GitHub`
+    * > `cd \home\code\repo`
     * > `gh repo clone TonyZOtto/opencv`
 
 ### Repeat for opencv_contrib
@@ -66,7 +66,8 @@
 ## Second Configuration Pass
 
 * In GUI:
-  * [ ] Set `CMAKE_MAKE_PROGRAM` to `E:/Lang/Qt/Tools/mingw1120_64/bin/mingw32-make.exe`
+  * [ ] Set `CMAKE_MAKE_PROGRAM` to `C:\Qt\Tools\mingw1310_64\binmingw32-make.exe`
+  * [ ] Add `CMAKE_CUSTOM_LINKER` to `C:\Qt\Tools\mingw1310_64\bin\ld.exe
   * [ ] Set `CMAKE_BUILD_TYPE` to `Debug`
   * [ ] Press [Configure], ..., ...
 ![image](https://github.com/TonyZOtto/ottoZcode/assets/146391472/0ff2c055-a3c9-4290-a3ed-11a29217e90c)
@@ -78,7 +79,7 @@
   * Check `BUILD_EXAMPLES`
   * Check `BUILD_WITH_DEBUG_INFO`
   * Check `WITH_QT`
-  * Specify `OPENCV_EXTRA_MODULES_PATH` as `E:/Code/GitHub/opencv_contrib/modules` _Note: must be forward / slash_
+  * Specify `OPENCV_EXTRA_MODULES_PATH` as `/home/code/repo/opencv_contrib/modules` _Note: must be forward / slash_
   * Press [Configure]
 
 ## Fourth Configuration Pass
