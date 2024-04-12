@@ -70,7 +70,6 @@
   * [ ] Add `CMAKE_CUSTOM_LINKER` to `C:\Qt\Tools\mingw1310_64\bin\ld.exe
   * [ ] Set `CMAKE_BUILD_TYPE` to `Debug`
   * [ ] Press [Configure], ..., ...
-![image](https://github.com/TonyZOtto/ottoZcode/assets/146391472/0ff2c055-a3c9-4290-a3ed-11a29217e90c)
 
 ## Third Configuration Pass
 * In GUI:
@@ -84,9 +83,9 @@
 
 ## Fourth Configuration Pass
 * In GUI:
-  * Specify `QT_QMAKE_EXECUTABLE` as `E:\Lang\Qt\6.6.0\mingw_64\bin\qmake.exe`
-  * Specify `Qt6_DIR` as `E:\Lang\Qt\6.6.0`
-  * Specify `CMAKE_INSTALL_PREFIX` as `E:\Lang\OpenCV4`
+  * Specify `QT_QMAKE_EXECUTABLE` as `\Qt\6.6.0\mingw_64\bin\qmake.exe`
+  * Specify `Qt6_DIR` as `\Qt\6.6.0`
+  * Specify `CMAKE_INSTALL_PREFIX` as `C:\home\code\temp\OpenCV4\build\install` _DO DIFFERENT next time!_
   * Press [Configure]
 
 ## Fifth Configuration Pass
@@ -120,17 +119,24 @@
   * > `E:`
   * > `cd /Temp/OpenCV4/Build`
   * > `mingw32-make -B` _Build all targets_
-  * > ..., ..., 
-  * > `mingw32-make install`
+  * > Lotsa coffee
 
-## **Repeat for Debug**
+## Install
+  * > `mingw32-make install`
+  * Copy `C:\home\code\temp\OpenCV4\build\install` to `C:\home\code\bin\DbgWin64-Qt6-OpenCV-v4.8.0` _Do this better above next time!_
+
+## Integration
+
+
+
+### **Repeat for Release**
 
 SUCCESS!
 
 # Listings
 
 ## Configure
-
+```
 Detected processor: AMD64
 CMake Warning (dev) at cmake/OpenCVUtils.cmake:144 (find_package):
   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
