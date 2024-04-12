@@ -123,11 +123,33 @@
 
 ## Install
   * > `mingw32-make install`
-  * Copy `C:\home\code\temp\OpenCV4\build\install` to `C:\home\code\bin\DbgWin64-Qt6-OpenCV-v4.8.0` _Do this better above next time!_
+  * Copy `C:\home\code\temp\OpenCV4\build\install` to `C:\home\code\3rdParty\OpenCV-v4.8.0` _Do this better above next time!_
 
 ## Integration
 
+### useOCV4.pri
 
+In /home/code/repo/INDIface6/src or ottozcode/src
+```
+# file: {repo}/src/useOCV.4.pri
+INCLUDEPATH *= ../../../3rdParty/OpenCV-v4.8.0/include  # typical #include's specify opencv2
+LIBS *= -L../../../3rdParty/OpenCV-v4.8.0/x64/mingw/bin
+
+LIBS *= -lopencv_core480d         # if DEBUG
+LIBS *= -lopencv_highgui480d
+LIBS *= -lopencv_imageproc480d
+LIBS *= -lopencv_objdetect480d
+
+LIBS *= -lopencv_core480          # if RELEASE
+LIBS *= -lopencv_highgui480
+LIBS *= -lopencv_imageproc480
+LIBS *= -lopencv_objdetect480
+```
+### CVMAJOR.pri
+
+```
+CVMAJOR = "CV0"
+```
 
 ### **Repeat for Release**
 
