@@ -8,8 +8,9 @@
       * [ ] Remove: `Alt+R`, `Ctrl+Q` _(EXIT)_
       * [ ] Change: FollowSymbolUnderCursorInNextSplit and JumpToFileUnderCursorInNextSplit from `Ctrl+E, F2` to `Ctrl+F2`
       * [ ] Change: QtCreator/GoToNextSplit to `Ctrl+F1`
-      * [ ] Set: Project Explorer/Build Project _(Changes)_ as `Ctrl+B`
-      * [ ] Set: Project Explorer/Build Project Only as `Alt+B`
+      * [ ] Set: Project Explorer/Build Project as `Ctrl+B`
+      * [ ] Set: Project Explorer/Build Project Only (no dependencies) as `Alt+B`
+      * [ ] Set: Project Explorer/BuildFile as `Ctrl+Alt+B`
       * [ ] Set: Project Explorer/Rebuild Session to `Ctrl+Shift+B`, Removing conflicts
       * [ ] Set: DeleteLine to `Ctrl+Del`
       * [ ] Set: CopyLineDown to `Ctrl+Down`, Removing ViewLineDown
@@ -43,7 +44,7 @@
       * Setter parameter name: `new_<name>`
       * Reset name: `reset_<name>`
       * Signal name: `changed_<name>`
-      * Member variable name: `m_<name>`
+      * Member variable name: `p_<name>`
   * Build & Run
     * General tab
       * Projects Directory
@@ -51,7 +52,7 @@
       * Build and Run
         * [x] Check: Save all files before build
     * Default Build Properties tab
-        * [ ] Default Build Directory: Replace leading `../` with `/QtTemp/`
+        * [ ] Default Build Directory: Replace leading `../` with `/tmp/QtBuild/`
         * `/QtTemp/%{JS: Util.asciify("build-%{Project:Name}-%{Kit:FileSystemName}-%{BuildConfig:Name}")}`
     * Application Output tab
       * [x] Check: Clear old output on a new rum
