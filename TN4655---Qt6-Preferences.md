@@ -65,10 +65,12 @@
 * /Help/About Plugins...
   * Navigate to `Utility`
     * Check `ToDo`
-    * Restart Qt Creator
   * Then, /Edit/Preferences...
     * Select `ToDo`
       * Add keywords if you like (such as MUSTDO Error #AA0000)
       * Select Whole Active Project if you like
+  * Search for QML
+    * Disable (uncheck) all related to QML, unless, of course, you need QML. Makes it much faster startup and normal operation in Creator.
   * Press `OK`
+  * Restart Qt Creator
 
