@@ -6,8 +6,8 @@
 * [ ] Chrome
   * [ ] Bing to `Chrome Download`,  Ignore Microsoft begging
   * [ ] Run downloaded `ChromeSetup.exe`
-    * [ ] Sign in `ottoztony:L358`
-  * [ ] Set as defULT browser
+    * [ ] Sign in `ottoztony:L3r769`
+  * [ ] Set as defalt browser
 
 * [ ] ~~VNC~~ _Hold for now_
   * ~~Viewer `https://www.realvnc.com/en/connect/download/viewer/`, Select [Windows], [x64], Press [Download]~~
@@ -24,7 +24,7 @@
   * When downloaded, run, press [Install]
   * When installed, press [Launch]
     * Press [Get Started], [Sign In]
-    * Press [Add Folder], add `H:\GDrive`
+    * Press [Add Folder], add `G:\GDrive`
     * Press [Next], [Got It]
     * Check `Pictures` and `Videos`, Press [Next]
     * Press [Next], [Open Drive]
@@ -139,11 +139,6 @@
   * Set Temporary folder to `H:\Temp\CUDA`
   * Agree, Select `Express`, Press [Next], ..., Press [Finish]~~
 
-
-
-
-
-
 ## Build Environment
 
 * [ ] Visual Studio Code
@@ -156,8 +151,7 @@
     * Default Tasks, Press [Next], Press [Install], ..., Press [Finish]
   * Windows Device Driver Kit
     * From [Windows VDK](https://www.microsoft.com/en-us/download/details.aspx?id=11800), Press [Download]
-    
-https://www.microsoft.com/en-us/download/details.aspx?id=11800
+      * `https://www.microsoft.com/en-us/download/details.aspx?id=11800`
 * [ ] g++ & friends
   * Reference: https://www.freecodecamp.org/news/how-to-install-c-and-cpp-compiler-on-windows/
   * [ ] From `https://www.msys2.org/`, Download `msys2-x86_64-20230718.exe`
@@ -170,8 +164,9 @@ https://www.microsoft.com/en-us/download/details.aspx?id=11800
     * $ `pacman -Syu`, ..., Enter `Y` twice
     * $
   * Add to PATH: `H:\Lang\Qt\Tools\mingw1120_64\bin`
-* [ ] CMake
-* [ ] Qt6
+* [ ] Qt6 with CMake
+* [ ] See TN???? for OpenCV4 build on Windows
+
 
  
  
