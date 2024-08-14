@@ -1,4 +1,5 @@
 # TN1518 - Building OpenCV4 on Windows g++ for Qt6
+Updated 08/14/24
 
 ## References
 
@@ -19,7 +20,9 @@
 
 * [ ] CMake
   * Test with > `cmake --version`, Expect v3.26 or later
-  * Else, check `PATH` or install (See [TN4121](./TN4121---Windows-Baseline-Setup))
+  * Else, check `PATH` or:
+    - [ ] From `https://cmake.org/download/#latest`
+    - [ ] download `cmake-3.`_x.x_`-windows-x86_64.msi` and run
 
 * [ ] Java & JNI
   * From: `https://www.java.com/download/ie_manual.jsp`, Select [Offline Installer]
