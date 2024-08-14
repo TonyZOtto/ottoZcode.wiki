@@ -47,6 +47,8 @@
   * Open CMD Console
     * > `cd \home\code\repo`
     * > `gh repo clone TonyZOtto/opencv`
+    * _Note for iffy connections:_
+      * Reference: [stackoverflow](https://stackoverflow.com/questions/3954852/how-to-complete-a-git-clone-for-a-big-project-on-an-unstable-connection)
 
 ### Repeat for opencv_contrib
 
