@@ -60,47 +60,45 @@ Updated 08/14/24
 * [ ] Open CMD Console
   * [ ] > `cd \Qt\Tools\CMake_64\bin`
 * [ ] Run > `cmake-gui`
-  * [ ] Set source code to: `/home/code/repo/opencv`
-  * [ ] Set binary directory to: `/home/code/temp/OpenCV4/Build`
+  * [ ] Set source code to: `\code\repo\opencv`
+  * [ ] Set binary directory to: `\code\temp\OpenCV4[D]\Build` _D for Debug_
   * [ ] Press [Configure]
     * Select `MinGW Makefiles` and default `Use Native Compilers`
     * Press [Finish]
 ![image](https://github.com/TonyZOtto/ottoZcode/assets/146391472/4919a9dc-cb32-492a-bd88-7405b1c7a5ab)
 
-
 ## Second Configuration Pass
-
 * In GUI:
-  * [ ] Set `CMAKE_MAKE_PROGRAM` to `C:\Qt\Tools\mingw1310_64\binmingw32-make.exe`
-  * [ ] Add `CMAKE_CUSTOM_LINKER` to `C:\Qt\Tools\mingw1310_64\bin\ld.exe
-  * [ ] Set `CMAKE_BUILD_TYPE` to `Debug`
-  * [ ] Press [Configure], ..., ...
+  * [ ] Add `CMAKE_MAKE_PROGRAM` to `C:\Qt\Tools\mingw1310_64\bin\mingw32-make.exe`
+  * [ ] Add `CMAKE_CUSTOM_LINKER` to `C:\Qt\Tools\mingw1310_64\bin\ld.exe`
+  * [ ] Set `CMAKE_BUILD_TYPE` to `Debug` _Or Release_
+  * [ ] Press [Configure]
 
 ## Third Configuration Pass
 * In GUI:
   * Review results, changing any that need to be changed:
   * Check `BUILD_DOCS`
   * Check `BUILD_EXAMPLES`
-  * Check `BUILD_WITH_DEBUG_INFO`
+  * Check `BUILD_WITH_DEBUG_INFO` _Uncheck for Release_
   * Check `WITH_QT`
   * Specify `OPENCV_EXTRA_MODULES_PATH` as `/home/code/repo/opencv_contrib/modules` _Note: must be forward / slash_
   * Press [Configure]
 
 ## Fourth Configuration Pass
 * In GUI:
-  * Specify `QT_QMAKE_EXECUTABLE` as `\Qt\6.6.0\mingw_64\bin\qmake.exe`
-  * Specify `Qt6_DIR` as `\Qt\6.6.0`
-  * Specify `CMAKE_INSTALL_PREFIX` as `C:\home\code\temp\OpenCV4\build\install` _DO DIFFERENT next time!_
+  * Specify `QT_QMAKE_EXECUTABLE` as `\Qt\6.8.0\mingw1310_64\bin\qmake.exe`
+  * Specify `Qt6_DIR` as `\Qt\6.8.0`
+  * Specify `CMAKE_INSTALL_PREFIX` as `C:\code\temp\OpenCV4[D]\build\install` _DO DIFFERENT next time!_ & _Omit D for Release_
   * Press [Configure]
 
 ## Fifth Configuration Pass
 * In GUI:
   * Uncheck `BUILD_JAVA`
-  * Specify `Java_JAVA_EXECUTABLE` as `C:\Program Files (x86)\Java\jre-1.8\bin`
+  * Add `Java_JAVA_EXECUTABLE` as `C:\Lang\java\jre\bin`
   * Specify `OPENCV_JAVA_SOURCE_VERSION` and `OPENCV_JAVA_TARGET_VERSION` to `1.8`
   * Check `INSTALL_BIN_EXAMPLES`, `INSTALL_C_EXAMPLES`, `INSTALL_TESTS`
   * Check `BUILD_DOCS`, `BUILD_EXAMPLES`, `BUILD_ZLIB`, `BUILD_TIFF`
-  * Check `BUILD_JPEG`, `BUILD_PNG`, `BUILD_WITH_DEBUG_INFO`
+  * Check `BUILD_JPEG`, `BUILD_PNG`, `BUILD_WITH_DEBUG_INFO` _Except Release_
   * Check `ENABLE_PRECOMPILED_HEADERS`, `CV_ENABLE_INTRINSICS`
   * Check ~~`WITH_CUDA`~~ _CUDA not available on FYH14X1 Laptop_
   * **Uncheck** `WITH_IPP` _IPP causes missing RunTmChk DLL_
@@ -114,15 +112,14 @@ Updated 08/14/24
 
 * In GUI:
   * Press [Generate]
-  * Review `E:/Temp/OpenCV4/Build/CMakeFiles/CMakeOutput.log`
-  * Review `E:/Temp/OpenCV4/Build/CMakeFiles/CMakeError.log`
+  * Review `C:\code\temp\OpenCV4[D]/Build/CMakeFiles/CMakeOutput.log`, if present
+  * Review `C:\code\temp\OpenCV4[D]/Build/CMakeFiles/CMakeError.log`
   * Fix anything fixable, Press [Generate]
  
 ## Build
 
 * In CMD console:
-  * > `E:`
-  * > `cd /Temp/OpenCV4/Build`
+  * > `cd \code\temp\OpenCV4D\build` _Omit D for Release_
   * > `mingw32-make -B` _Build all targets_
   * > Lotsa coffee
 
