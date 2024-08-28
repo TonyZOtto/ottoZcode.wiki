@@ -125,7 +125,7 @@ Updated 08/14/24
 
 ## Install
   * > `mingw32-make install`
-  * Copy `C:\home\code\temp\OpenCV4\build\install` to `C:\home\code\3rdParty\OpenCV-v4.8.0` _Do this better above next time!_
+  * `copy C:\code\temp\OpenCV4\build\install C:\code\bin\3P\OpenCV-v4.10.0` _Do this better above next time!_
 
 ## Integration
 
