@@ -10,24 +10,30 @@ Updated 08/14/24
 
 ## Prerequsites
 
+* [ ] Qt v6.8.2 or later
+
+* [ ] PATH:
+  * C:\Qt\Tools\mingw1310_64\bin
+  * C:\Qt\6.8.2\mingw_64\bin
+  * C:\Qt\Tools\CMake_64\bin
+  * C:\Qt\Tools\QtCreator\bin
+
+* [ ] Environment
+
 * [ ] gcc & Friends
-  * Test with > `gcc --version`, `g++ --version`, `gdb --version`, Expect v13.2 or later
-  * Else, add `C:\Qt\Tools\mingw1310_64\bin` to PATH.
+  * copy c++.exe to cc.exe
+  * Test with > `c++ --version`, `gcc --version`, `g++ --version`, Expect v13.1.0 or later
+  * > `gdb --version` v11.2 or later
 
-* [ ] Git for Windows, SmartGit, Github Desktop
+* [ ] CMake with Qt
+  * Test with > `cmake --version`, Expect v3.29.3 or later
 
-* [ ] Qt v6.7 or later
-
-* [ ] CMake
-  * Test with > `cmake --version`, Expect v3.26 or later
-  * Else, check `PATH` or:
-    - [ ] From `https://cmake.org/download/#latest`
-    - [ ] download `cmake-3.`_x.x_`-windows-x86_64.msi` and run
+* [ ] Git for Windows, SmartGit, Github Desktop, TourtoiseGit as desired
 
 * [ ] Java & JNI
   * From: `https://www.java.com/download/ie_manual.jsp`, Select [Offline Installer]
   * From: `https://www.java.com/en/download/windows_offline.jsp`, Press [Download]
-  * When downloaded, Run `jre-8u391-windows-i586.exe` or later
+  * When downloaded, Run `jre-8u441-windows-i586.exe` or later
     * Check Change Destination, Press [Install]
     * Press [Change], Install to `\Lang\Java\jre-1.8`, Press [Install], ..., Press [Close]
     
@@ -39,7 +45,7 @@ Updated 08/14/24
 ### Download ZIP
   * From: [Github OpenCV Releases](https://github.com/opencv/opencv/releases/tag/4.5.1) or later
   * Download: [Source v4.5.1 Zip](https://github.com/opencv/opencv/archive/refs/tags/4.5.1.zip) or later
-  * When download complete, extract to `\home\code\repo\OpenCV`
+  * When download complete, extract to `\home\code\repo\opencv`
 
 ### Fork Repository
   * From: `https://github.com/opencv/opencv`
@@ -57,44 +63,24 @@ Updated 08/14/24
 
 ## Initial Configuration
 
-* [ ] Open CMD Console
-  * [ ] > `cd \Qt\Tools\CMake_64\bin`
 * [ ] Run > `cmake-gui`
   * [ ] Set source code to: `\code\repo\opencv`
-  * [ ] Set binary directory to: `\code\temp\OpenCV4[D]\Build` _D for Debug_
-  * [ ] Press [Configure]
-    * Select `MinGW Makefiles` and default `Use Native Compilers`
-    * Press [Finish]
-![image](https://github.com/TonyZOtto/ottoZcode/assets/146391472/4919a9dc-cb32-492a-bd88-7405b1c7a5ab)
-
-## Second Configuration Pass
-* In GUI:
-  * [ ] Add `CMAKE_MAKE_PROGRAM` to `C:\Qt\Tools\mingw1310_64\bin\mingw32-make.exe`
-  * [ ] Add `CMAKE_CUSTOM_LINKER` to `C:\Qt\Tools\mingw1310_64\bin\ld.exe`
+  * [ ] Set binary build directory to: `\code\temp\OpenCV4[D]\build` _D for Debug_
+  * [ ] Add `CMAKE_MAKE_PROGRAM` FILEPATH to `C:\Qt\Tools\mingw1310_64\bin\mingw32-make.exe`
+  * [ ] Add `CMAKE_CUSTOM_LINKER` FILEPATH to `C:\Qt\Tools\mingw1310_64\bin\ld.exe`
+  * [ ] Add `CMAKE_C_COMPILER` FILEPATH to `C:/Qt/Tools/mingw1310_64/bin/cc.exe`
+  * [ ] Add `CMAKE_CXX_COMPILER` FILEPATH to `C:/Qt/Tools/mingw1310_64/bin/c++.exe`
   * [ ] Set `CMAKE_BUILD_TYPE` to `Debug` _Or Release_
-  * [ ] Press [Configure]
-
-## Third Configuration Pass
-* In GUI:
-  * Review results, changing any that need to be changed:
   * Check `BUILD_DOCS`
   * Check `BUILD_EXAMPLES`
   * Check `BUILD_WITH_DEBUG_INFO` _Uncheck for Release_
   * Check `WITH_QT`
   * Specify `OPENCV_EXTRA_MODULES_PATH` as `/home/code/repo/opencv_contrib/modules` _Note: must be forward / slash_
-  * Press [Configure]
-
-## Fourth Configuration Pass
-* In GUI:
-  * Specify `QT_QMAKE_EXECUTABLE` as `\Qt\6.8.0\mingw1310_64\bin\qmake.exe`
-  * Specify `Qt6_DIR` as `\Qt\6.8.0`
-  * Specify `CMAKE_INSTALL_PREFIX` as `C:\code\temp\OpenCV4[D]\build\install` _DO DIFFERENT next time!_ & _Omit D for Release_
-  * Press [Configure]
-
-## Fifth Configuration Pass
-* In GUI:
+  * Specify `QT_QMAKE_EXECUTABLE` as `\Qt\6.8.2\mingw_64\bin\qmake.exe`
+  * Specify `Qt6_DIR` as `\Qt\6.8.2`
+  * Specify `CMAKE_INSTALL_PREFIX` as `C:\code\temp\OpenCV4[D]\install` _Omit D for Release_
   * Uncheck `BUILD_JAVA`
-  * Add `Java_JAVA_EXECUTABLE` as `C:\Lang\java\jre\bin`
+  * Add `Java_JAVA_EXECUTABLE` PATH as `C:\Lang\java\jre\bin`
   * Specify `OPENCV_JAVA_SOURCE_VERSION` and `OPENCV_JAVA_TARGET_VERSION` to `1.8`
   * Check `INSTALL_BIN_EXAMPLES`, `INSTALL_C_EXAMPLES`, `INSTALL_TESTS`
   * Check `BUILD_DOCS`, `BUILD_EXAMPLES`, `BUILD_ZLIB`, `BUILD_TIFF`
@@ -103,9 +89,11 @@ Updated 08/14/24
   * Check ~~`WITH_CUDA`~~ _CUDA not available on FYH14X1 Laptop_
   * **Uncheck** `WITH_IPP` _IPP causes missing RunTmChk DLL_
   * **Uncheck** `INSTALL_PYTHON_EXAMPLES` _`pbsensor` compile error_
-  * **Uncheck** `BUILD_opencv-videoio` _for compile errors--for now_
+  * **Uncheck** `BUILD_opencv-videoio` _compile errors--for now_
   * Check `WITH_DIRECTX`, `WITH_EIGEN`, `WITH_OPENGL`
   * Press [Configure]
+    * Select `MinGW Makefiles` and default `Use Native Compilers`
+    * Press [Finish]
   * Pray for `Configuration Complete` with out errors, else fix and keep trying
 
 ## Generate
